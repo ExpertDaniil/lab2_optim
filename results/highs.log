@@ -1,0 +1,100 @@
+
+=== Базовый ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e-01, 8e+00]
+  Bound  [9e+00, 2e+01]
+  RHS    [8e+00, 2e+01]
+Presolving model
+29 rows, 60 cols, 120 nonzeros  0s
+28 rows, 60 cols, 115 nonzeros  0s
+Presolve : Reductions: rows 28(-1); columns 60(-0); elements 115(-5)
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 28(355) 0s
+         43     4.5294000000e+02 Pr: 0(0) 0s
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 43
+Objective value     :  4.5294000000e+02
+Relative P-D gap    :  2.5099756639e-16
+HiGHS run time      :          0.00
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+=== Перегрузка ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e-01, 8e+00]
+  Bound  [9e+00, 2e+01]
+  RHS    [8e+00, 2e+01]
+Presolving model
+29 rows, 60 cols, 120 nonzeros  0s
+28 rows, 60 cols, 115 nonzeros  0s
+Presolve : Reductions: rows 28(-1); columns 60(-0); elements 115(-5)
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 28(355) 0s
+         43     4.5405800000e+02 Pr: 0(0) 0s
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 43
+Objective value     :  4.5405800000e+02
+Relative P-D gap    :  3.7556932503e-16
+HiGHS run time      :          0.00
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+=== Отказ дуги ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e-01, 8e+00]
+  Bound  [9e+00, 2e+01]
+  RHS    [8e+00, 2e+01]
+Presolving model
+29 rows, 59 cols, 118 nonzeros  0s
+27 rows, 58 cols, 111 nonzeros  0s
+Presolve : Reductions: rows 27(-2); columns 58(-2); elements 111(-9)
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     7.9430000000e+01 Pr: 27(329) 0s
+         38     4.6311000000e+02 Pr: 0(0) 0s
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 38
+Objective value     :  4.6311000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+=== Рост спроса ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e-01, 8e+00]
+  Bound  [9e+00, 2e+01]
+  RHS    [1e+01, 2e+01]
+Presolving model
+Problem status detected on presolve: Infeasible
+Model status        : Infeasible
+Objective value     :  0.0000000000e+00
+HiGHS run time      :          0.00
+The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+
+=== Стрессовый ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e-01, 8e+00]
+  Bound  [9e+00, 2e+01]
+  RHS    [1e+01, 2e+01]
+Presolving model
+Problem status detected on presolve: Infeasible
+Model status        : Infeasible
+Objective value     :  0.0000000000e+00
+HiGHS run time      :          0.00
+The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
